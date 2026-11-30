@@ -1,0 +1,33 @@
+# Virtual environment / Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and configs with keys
+.env
+.env.*
+!.env.example
+.gh_token
+*.token
+
+# Local data / heavy files
+input/
+output/
+temp/
+banners/
+tools/
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.avi
+*.gif
+*.wav
+*.srt
+*.ass
+
+# Logs / caches
+*.log
+.pytest_cache/
+.DS_Store
